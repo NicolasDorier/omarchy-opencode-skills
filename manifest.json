@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "nicolasdorier.opencode-skills",
+  "name": "OpenCode Skills",
+  "version": "1.0.0",
+  "author": "Nicolas Dorier",
+  "license": "MIT",
+  "description": "Choose which skills OpenCode advertises to the model.",
+  "kinds": ["panel"],
+  "entryPoints": { "panel": "Skills.qml" }
+}

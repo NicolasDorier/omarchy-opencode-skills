@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=OpenCode Skills
+Comment=Choose which skills OpenCode shows to the model
+Exec=omarchy-shell shell summon nicolasdorier.opencode-skills
+Icon=omarchy-agent-opencode
+Terminal=false
+Categories=Development;
+Keywords=Omarchy;Agent;Discovery;Context;
